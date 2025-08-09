@@ -5,6 +5,14 @@ const app = express()
 
 const port = 4000
 
+const githubData = {
+    username: 'nishnat chaudhari',
+    email: 'nishantpatilchpsd@gmail.com',
+    Location: 'Mumbai',
+
+}
+
+
 app.get('/', (req, res) => {
   res.send('Hello World!')
 })
@@ -19,6 +27,10 @@ app.get('/login', (req, res) => {
 
 app.get('/youtube', (req, res) => {
     res.send('<h2>Backend with chai aur code<h2>')
+})
+
+app.get('/github', (req, res) => {
+    res.json(githubData)
 })
 
 app.listen(process.env.PORT, () => {
